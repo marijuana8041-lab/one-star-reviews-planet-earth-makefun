@@ -8,7 +8,7 @@ The funniest one-line 1-star review of Planet Earth, in 159 characters at most. 
 
 The entry:
 
-> One star. Rented a planet, got charged extra for weather, the Wi-Fi barely reaches the countryside, and the landlord never answers. Would not orbit again.
+> One star. Rented a planet, got charged extra for the weather, the Wi-Fi barely reaches the countryside, and the landlord never answers. Would not orbit again.
 
 ## Run it
 

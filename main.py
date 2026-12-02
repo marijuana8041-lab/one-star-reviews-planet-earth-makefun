@@ -8,7 +8,7 @@ Deterministic, standard library only, no network access.
 import os
 from pathlib import Path
 
-ENTRY = "One star. Rented a planet, got charged extra for weather, the Wi-Fi barely reaches the countryside, and the landlord never answers. Would not orbit again."
+ENTRY = "One star. Rented a planet, got charged extra for the weather, the Wi-Fi barely reaches the countryside, and the landlord never answers. Would not orbit again."
 
 MAX_CHARS = 159
 
